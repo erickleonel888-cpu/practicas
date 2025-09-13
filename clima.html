@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Clima ahora — Weather App</title>
+  <meta name="description" content="App simple que muestra el clima actual usando geolocalización y OpenWeatherMap">
+    <link rel="stylesheet" type="text/css" href="css/clima.css">
+
+</head>
+<body>
+  <article class="card" role="application" aria-labelledby="title">
+    <header class="app-header">
+      <div>
+        <h1 id="title">Clima ahora</h1>
+        <div class="meta">Muestra el clima actual usando geolocalización y OpenWeatherMap</div>
+      </div>
+      <div style="margin-left:auto" id="status"></div>
+    </header>
+
+    <section id="content">
+      <div class="center" style="margin-top:16px" id="loader">
+        <div class="spinner" aria-hidden="true"></div>
+      </div>
+
+      <div id="weatherCard" hidden>
+        <div class="main-grid">
+          <div class="weather-icon" id="icon">🌤️</div>
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:start">
+              <div>
+                <p class="temp" id="temp">--°C</p>
+                <div class="descr" id="description">Cargando...</div>
+              </div>
+              <div style="text-align:right">
+                <div class="meta" id="location">—</div>
+                <div class="meta" id="time">—</div>
+              </div>
+            </div>
+
+            <div class="details" id="details">
+              <div class="detail">
+                <div class="label">Sensación</div>
+                <div class="value" id="feels">--°C</div>
+              </div>
+              <div class="detail">
+                <div class="label">Humedad</div>
+                <div class="value" id="humidity">--%</div>
+              </div>
+              <div class="detail">
+                <div class="label">Viento</div>
+                <div class="value" id="wind">-- m/s</div>
+              </div>
+              <div class="detail">
+                <div class="label">Presión</div>
+                <div class="value" id="pressure">-- hPa</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="controls">
+          <input class="input" id="cityInput" placeholder="Buscar ciudad (si rechazaste ubicación)" aria-label="Buscar ciudad">
+          <button class="btn" id="searchBtn">Buscar</button>
+          <button class="btn secondary" id="retryBtn">Reintentar ubicación</button>
+        </div>
+
+        <div id="messageArea"></div>
+      </div>
+    </section>
+  </article>
+
+  <!-- CAPAS DE LLUVIA / NIEVE (se agregan dinámicamente) -->
+  <div id="effects"></div>
+
+  <script src="clima.js"></script>
+</body>
+</html>

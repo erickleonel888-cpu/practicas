@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gato café</title>
+    <link rel="stylesheet" type="text/css" href="css/cafe_aroma.css">
+</head>
+<body>
+    <header> 
+        <h1> Gato café </h1>
+        <p> Un buen café con compañía de un gran amigo: un gato</p>
+    </header>
+
+    <section class="hero">
+        <h2> Disfruta nuestro Café artesanal </h2>
+        <p> Granos seleccionados, tostados perfecto, vive una gran experiencia </p>
+        <button class="btn" id="subscribeBtn">Suscríbete</button>
+    </section>
+
+    <section class="features">
+        <article>
+            <h3>Granos premium</h3>
+            <p>Selección de las mejores fincas para un sabor incomparable</p>
+        </article>
+        <article>
+            <h3>Tostado</h3>
+            <p>Procesos tradicionales que resaltan su sabor</p>
+        </article>
+        <article>
+            <h3>Entrega a domicilio</h3>
+            <p>Recibe tu café caliente en tu casa</p>
+        </article>
+    </section>
+
+    <section>
+        <h3>Contáctanos</h3>
+        <!-- CORREGIDO: form y for -->
+        <form id="contactForm">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" required>
+            <div class="error" id="nameError"></div>
+
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required>
+            <div class="error" id="emailError"></div>        
+
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <div class="error" id="messageError"></div>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h3>¡Gracias por contactarnos!</h3>
+            <p>Tu mensaje se envió correctamente.</p>
+        </div>
+    </div>
+
+    <script src="js/cafe_aroma.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('../img/ima.jpeg'); 
+  background-size: cover;         /* La imagen cubre todo el fondo */
+  background-position: center;    /* Centrada */
+  background-repeat: no-repeat;   /* No se repite */
+
+   display: flex;
+  justify-content: center;  /* Centra horizontalmente */
+  align-items: center; 
+
+}
+
+/* Contenedor principal */
+main {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Títulos */
+h1 {
+    color: #333;
+    margin-bottom: 15px;
+}
+h2, h3, h4, h5 {
+    color: #444;
+    margin: 10px 0 5px;
+}
+
+/* Párrafos */
+p {
+    color: #555;
+    margin: 5px 0 15px;
+}
+
+/* Imagen (cuando la agregues) */
+img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+img:hover {
+    transform: rotate(5deg) scale(1.1);
+}
+
+/* Botón */
+button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s, transform 0.2s;
+}
+button:hover {
+    background: #45a049;
+    transform: scale(1.05);
+}
+
+/* Contacto oculto */
+#contacto {
+    display: none;
+    margin-top: 15px;
+    color: #222;
+    font-weight: bold;
+}

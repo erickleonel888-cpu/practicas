@@ -1,0 +1,82 @@
+/* ======== ESTILOS GENERALES ======== */
+body {
+  font-family: Arial, sans-serif; /* Fuente del texto */
+  text-align: center;             /* Centra el contenido en horizontal */
+  margin: 0;                      /* Elimina márgenes por defecto */
+  min-height: 100vh;              /* Cubre toda la pantalla en altura */
+  
+  /* Fondo con imagen */
+  background-image: url('../img/fondo.jpg'); 
+  background-size: cover;         /* La imagen cubre todo el fondo */
+  background-position: center;    /* Centrada */
+  background-repeat: no-repeat;   /* No se repite */
+
+  /* Centrado vertical y horizontal con flexbox */
+  display: flex;
+  justify-content: center;  /* Centra horizontalmente */
+  align-items: center;      /* Centra verticalmente */
+}
+
+/* ======== CONTENEDOR DEL LOGIN ======== */
+.container {
+  background-color: rgba(255, 255, 255, 0.85); /* Blanco semitransparente */
+  padding: 30px;              /* Espacio interno */
+  border-radius: 10px;        /* Esquinas redondeadas */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* Sombra suave */
+  display: inline-block;      /* Caja ajustada al contenido */
+}
+
+/* ======== TÍTULO ======== */
+.top-header header {
+  font-size: 24px;     /* Tamaño grande */
+  font-weight: bold;   /* Negrita */
+  margin-bottom: 15px; /* Espacio inferior */
+}
+
+/* ======== CAMPOS DE TEXTO ======== */
+.input-field {
+  margin: 15px 0; /* Separación entre campos */
+}
+
+.input-field input {
+  padding: 10px;          /* Espacio interno */
+  font-size: 16px;        /* Texto más grande */
+  width: 250px;           /* Ancho fijo */
+  border: 1px solid #ccc; /* Borde gris */
+  border-radius: 5px;     /* Bordes redondeados */
+}
+
+/* ======== BOTÓN DE ENVIAR ======== */
+.submit {
+  padding: 10px 20px;           /* Espaciado interno */
+  font-size: 16px;              /* Texto del botón */
+  cursor: pointer;              /* Mano al pasar encima */
+  margin-top: 15px;             /* Separación respecto a inputs */
+  border: none;                 /* Sin borde */
+  background-color: #3498db;    /* Azul moderno */
+  color: white;                 /* Texto blanco */
+  border-radius: 5px;           /* Bordes redondeados */
+  transition: background-color 0.3s ease; /* Animación suave */
+}
+
+/* Efecto al pasar el mouse */
+.submit:hover {
+  background-color: #2980b9; /* Azul más oscuro */
+}
+
+/* ======== RECORDAR / OLVIDAR ======== */
+.button {
+  display: flex;                   /* Distribuye en fila */
+  justify-content: space-between;  /* Uno a la izquierda, otro a la derecha */
+  margin-top: 15px;                /* Separación del botón */
+  font-size: 14px;                 /* Texto más pequeño */
+}
+
+.button a {
+  color: #3498db;       /* Azul */
+  text-decoration: none; /* Sin subrayado */
+}
+
+.button a:hover {
+  text-decoration: underline; /* Subrayado al pasar */
+}

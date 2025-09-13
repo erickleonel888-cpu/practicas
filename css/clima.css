@@ -1,0 +1,70 @@
+:root{
+  --bg:#e6f2ff;
+  --card-bg: rgba(255,255,255,0.85);
+  --accent:#0066cc;
+  --muted:#666;
+  --glass-blur:8px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  display:flex;align-items:center;justify-content:center;min-height:100vh;background:linear-gradient(180deg,var(--bg),#ffffff);
+  transition:background 600ms ease;overflow:hidden;padding:20px;
+}
+
+/* ---------- Background states ---------- */
+body.sunny{background:linear-gradient(180deg,#87cefa,#e6f7ff)}
+body.cloudy{background:linear-gradient(180deg,#dfe7ee,#f3f6f9)}
+body.rain{background:linear-gradient(180deg,#5b6b76,#29323a)}
+body.snow{background:linear-gradient(180deg,#f9fbff,#e6f7ff)}
+
+/* ---------- Card ---------- */
+.card{
+  width:100%;max-width:520px;background:var(--card-bg);border-radius:14px;padding:20px;box-shadow:0 8px 30px rgba(0,0,0,0.12);
+  backdrop-filter: blur(var(--glass-blur));
+}
+header.app-header{display:flex;gap:12px;align-items:center}
+header.app-header h1{margin:0;font-size:1.25rem}
+.meta{color:var(--muted);font-size:0.9rem}
+
+/* ---------- Layout ---------- */
+.main-grid{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;margin-top:12px}
+.weather-icon{width:120px;height:120px;display:flex;align-items:center;justify-content:center;font-size:64px}
+.temp{font-size:2.6rem;font-weight:700;margin:0}
+.descr{font-size:1rem;margin-top:6px;color:var(--muted)}
+.details{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.detail{flex:1 1 140px;background:rgba(255,255,255,0.6);padding:10px;border-radius:8px;text-align:center}
+.label{font-size:0.8rem;color:var(--muted)}
+.value{font-weight:600}
+
+/* ---------- Search / controls ---------- */
+.controls{margin-top:14px;display:flex;gap:8px;align-items:center}
+.input{flex:1;padding:10px;border-radius:8px;border:1px solid #ddd}
+button.btn{padding:10px 12px;border-radius:8px;border:0;background:var(--accent);color:white;cursor:pointer}
+button.btn.secondary{background:#6c757d}
+
+/* ---------- Spinner ---------- */
+.spinner{display:inline-block;width:48px;height:48px;border-radius:50%;border:5px solid rgba(0,0,0,0.08);border-top-color:var(--accent);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.center{display:flex;align-items:center;justify-content:center}
+
+/* ---------- Rain drops ---------- */
+.rain-layer{position:fixed;inset:0;pointer-events:none;opacity:0.9}
+.raindrop{position:absolute;top:-10%;width:2px;height:60px;opacity:0.45;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(120vh);opacity:1}}
+
+/* ---------- Snow particles ---------- */
+.snow-layer{position:fixed;inset:0;pointer-events:none}
+.flake{position:absolute;top:-5%;font-size:14px;opacity:0.9;animation:flake linear infinite}
+@keyframes flake{to{transform:translateY(110vh) rotate(360deg);opacity:0.8}}
+
+/* ---------- Errors / messages ---------- */
+.msg{padding:10px;background:#fff4e5;border-left:4px solid #ffb84d;border-radius:6px;color:#6a4d00;margin-top:12px}
+
+/* Responsive */
+@media (max-width:520px){
+  .main-grid{grid-template-columns:90px 1fr}
+  .weather-icon{width:90px;height:90px;font-size:48px}
+}

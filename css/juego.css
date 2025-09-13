@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+
+  /* Imagen de fondo + degradado oscuro */
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('../img/bosque.jpg') no-repeat center center;
+  background-size: cover;       /* Cubre toda la pantalla */
+  background-attachment: fixed; /* Efecto tipo parallax */
+  
+  /* Centrado con flexbox */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* Título */
+h1 {
+  color: #fff;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+  margin-bottom: 20px;
+}
+
+/* Botonera */
+.buttons {
+  margin: 20px 0;
+}
+
+/* Botones */
+button {
+  font-size: 18px;
+  padding: 15px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #ff758c;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+  background: #ff4e6d;
+  transform: scale(1.1);
+}
+
+/* Resultado */
+#resultado {
+  font-size: 20px;
+  margin-top: 20px;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* Contador */
+.contador {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #eee;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
